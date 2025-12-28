@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salom HTML</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        .card {
+            background: rgba(0,0,0,0.4);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            width: 90%;
+            max-width: 350px;
+        }
+        button {
+            background: gold;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        button:hover {
+            background: orange;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>👋 Salom!</h1>
+    <p>Bu HTML telefon orqali yozildi</p>
+    <button onclick="salom()">Bos!</button>
+</div>
+
+<script>
+    function salom() {
+        alert("HTML + JavaScript ishlayapti 🚀");
+    }
+</script>
+
+</body>
+</html>
